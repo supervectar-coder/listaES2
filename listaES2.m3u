@@ -35,6 +35,14 @@ http://sfnooesvp.top:8080/heir001/Hehe321@espro/77068
 http://sfnooesvp.top:8080/heir001/Hehe321@espro/77106
 #EXTINF:-1 tvg-id="mindi.movistarplus.es" tvg-name="ES: M+ INDIE FHD" tvg-logo="https://docdog.top/logo/countries/spain/movistar/M_Indie.png" group-title="ES | M+ CINE Y SERIES",ES: M+ INDIE FHD
 http://sfnooesvp.top:8080/heir001/Hehe321@espro/77069
+#EXTINF:-1 tvg-id="M+ NAVIDAD HD" tvg-name="ES: M+ NAVIDAD HD" tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/MNAVID.png" group-title="ES | M+ CINE Y SERIES",ES: M+ NAVIDAD HD
+http://sfnooesvp.top:8080/heir001/Hehe321@espro/77128
+#EXTINF:-1 tvg-id="M+ NAVIDAD HD" tvg-name="ES: M+ NAVIDAD FHD" tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/MNAVID.png" group-title="ES | M+ CINE Y SERIES",ES: M+ NAVIDAD FHD
+http://sfnooesvp.top:8080/heir001/Hehe321@espro/77092
+#EXTINF:-1 tvg-id="M+ THRILLER HD" tvg-name="ES: M+ THRILLER HD" tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/MTHRI.png" group-title="ES | M+ CINE Y SERIES",ES: M+ THRILLER HD
+http://sfnooesvp.top:8080/heir001/Hehe321@espro/77129
+#EXTINF:-1 tvg-id="M+ THRILLER HD" tvg-name="ES: M+ THRILLER FHD" tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/MTHRI.png" group-title="ES | M+ CINE Y SERIES",ES: M+ THRILLER FHD
+http://sfnooesvp.top:8080/heir001/Hehe321@espro/77093
 #EXTINF:-1 tvg-id="dcesp.movistarplus.es" tvg-name="ES: M+ CINE ESPAÑOL HD" tvg-logo="https://docdog.top/logo/countries/spain/movistar/M_Cine_Espaol.png" group-title="ES | M+ CINE Y SERIES",ES: M+ CINE ESPAÑOL HD
 http://sfnooesvp.top:8080/heir001/Hehe321@espro/77107
 #EXTINF:-1 tvg-id="dcesp.movistarplus.es" tvg-name="ES: M+ CINE ESPAÑOL FHD" tvg-logo="https://docdog.top/logo/countries/spain/movistar/M_Cine_Espaol.png" group-title="ES | M+ CINE Y SERIES",ES: M+ CINE ESPAÑOL FHD
@@ -119,14 +127,6 @@ http://sfnooesvp.top:8080/heir001/Hehe321@espro/76790
 http://sfnooesvp.top:8080/heir001/Hehe321@espro/77136
 #EXTINF:-1 tvg-id="bbdra.movistarplus.es" tvg-name="ES: BBC SERIES FHD" tvg-logo="https://docdog.top/logo/countries/new/es/BBC_SERIES.png" group-title="ES | M+ CINE Y SERIES",ES: BBC SERIES FHD
 http://sfnooesvp.top:8080/heir001/Hehe321@espro/77091
-#EXTINF:-1 tvg-id="mvciva.movistarplus.es" tvg-name="ES: M+ LOS 2000 HD" tvg-logo="https://docdog.top/logo/countries/new/es/M+_LOS_2000.png" group-title="ES | M+ CINE Y SERIES",ES: M+ LOS 2000 HD
-http://sfnooesvp.top:8080/heir001/Hehe321@espro/77128
-#EXTINF:-1 tvg-id="mvciva.movistarplus.es" tvg-name="ES: M+ LOS 2000 FHD" tvg-logo="https://docdog.top/logo/countries/new/es/M+_LOS_2000.png" group-title="ES | M+ CINE Y SERIES",ES: M+ LOS 2000 FHD
-http://sfnooesvp.top:8080/heir001/Hehe321@espro/77092
-#EXTINF:-1 tvg-id="morgul.movistarplus.es" tvg-name="ES: M+ TOP COMEDIA ESPANOLA HD" tvg-logo="https://docdog.top/logo/countries/new/es/M+_TOP_COMEDIA_ESPANOLA.png" group-title="ES | M+ CINE Y SERIES",ES: M+ TOP COMEDIA ESPANOLA HD
-http://sfnooesvp.top:8080/heir001/Hehe321@espro/77129
-#EXTINF:-1 tvg-id="morgul.movistarplus.es" tvg-name="ES: M+ TOP COMEDIA ESPANOLA FHD" tvg-logo="https://docdog.top/logo/countries/new/es/M+_TOP_COMEDIA_ESPANOLA.png" group-title="ES | M+ CINE Y SERIES",ES: M+ TOP COMEDIA ESPANOLA FHD
-http://sfnooesvp.top:8080/heir001/Hehe321@espro/77093
 #EXTINF:-1 tvg-id="freeli.movistarplus.es" tvg-name="ES: M+ CERO HD" tvg-logo="https://docdog.top/logo/countries/new/es/M+_CERO.png" group-title="ES | M+ CINE Y SERIES",ES: M+ CERO HD
 http://sfnooesvp.top:8080/heir001/Hehe321@espro/77157
 #EXTINF:-1 tvg-id="freeli.movistarplus.es" tvg-name="ES: M+ CERO FHD" tvg-logo="https://docdog.top/logo/countries/new/es/M+_CERO.png" group-title="ES | M+ CINE Y SERIES",ES: M+ CERO FHD
